@@ -1,0 +1,10 @@
+C:\Users\305-10\Desktop\Pashkov\Prakt11_3_Pashkov\bin\Debug\Prakt11_3_Pashkov.exe.config
+C:\Users\305-10\Desktop\Pashkov\Prakt11_3_Pashkov\bin\Debug\Prakt11_3_Pashkov.exe
+C:\Users\305-10\Desktop\Pashkov\Prakt11_3_Pashkov\bin\Debug\Prakt11_3_Pashkov.pdb
+C:\Users\305-10\Desktop\Pashkov\Prakt11_3_Pashkov\obj\Debug\Prakt11_3_Pashkov.csproj.AssemblyReference.cache
+C:\Users\305-10\Desktop\Pashkov\Prakt11_3_Pashkov\obj\Debug\Prakt11_3_Pashkov.Robot.resources
+C:\Users\305-10\Desktop\Pashkov\Prakt11_3_Pashkov\obj\Debug\Prakt11_3_Pashkov.Properties.Resources.resources
+C:\Users\305-10\Desktop\Pashkov\Prakt11_3_Pashkov\obj\Debug\Prakt11_3_Pashkov.csproj.GenerateResource.cache
+C:\Users\305-10\Desktop\Pashkov\Prakt11_3_Pashkov\obj\Debug\Prakt11_3_Pashkov.csproj.CoreCompileInputs.cache
+C:\Users\305-10\Desktop\Pashkov\Prakt11_3_Pashkov\obj\Debug\Prakt11_3_Pashkov.exe
+C:\Users\305-10\Desktop\Pashkov\Prakt11_3_Pashkov\obj\Debug\Prakt11_3_Pashkov.pdb
